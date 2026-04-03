@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do App / Checklist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>To-do App</h1>
+    
+    <form id="task-form">
+        <input type="text" id="task-input" placeholder="Ajouter une nouvelle tâche" required>
+        <button type="submit">Ajouter</button>
+    </form>
+    <div id="error-message"></div>
+    <ul id="task-list">
+        <li>
+            <input type="checkbox" id="task-1">
+            <label for="task-1">Exemple de tâche 1</label>
+            <button class="delete-btn">Supprimer</button>
+        </li>
+        <li>
+            <input type="checkbox" id="task-2">
+            <label for="task-2">Exemple de tâche 2</label>
+            <button class="delete-btn">Supprimer</button>
+        </li>
+    </ul>
+    <div id="task-count">Nombre de tâches : 2</div>
+    <script src="script.js"></script>
+</body>
+</html>
